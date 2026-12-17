@@ -8,7 +8,7 @@ pipeline {
     }
 
     environment {
-        DOCKER_IMAGE = 'shashikanth5/second_ia''
+        DOCKER_IMAGE = 'shashikanth5/second_ia'
     }
 
     stages {
